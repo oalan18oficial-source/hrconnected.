@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR CONNECT | Recursos Humanos</title>
+  <style>
+    /* ====== ESTILO GLOBAL ====== */
+    :root {
+      --azul-principal: #1a4e8a;
+      --azul-secundario: #2b6cb0;
+      --cinza-claro: #f6f8fa;
+      --texto: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--texto);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* ====== CABEÇALHO ====== */
+    header {
+      background: linear-gradient(135deg, var(--azul-principal), var(--azul-secundario));
+      color: white;
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* ====== MENU ====== */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 40px;
+      padding: 15px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--azul-principal);
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--azul-secundario);
+    }
+
+    /* ====== SEÇÕES ====== */
+    section {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    section h2 {
+      color: var(--azul-principal);
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      max-width: 750px;
+      margin: 0 auto 40px;
+      color: #555;
+      font-size: 1.05rem;
+    }
+
+    /* ====== SERVIÇOS ====== */
+    .servicos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .servico {
+      background-color: white;
+      padding: 30px 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+
+    .servico:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .servico h3 {
+      color: var(--azul-principal);
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+
+    .servico p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .servico a {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--azul-secundario);
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .servico a:hover {
+      color: #ffb703;
+    }
+
+    /* ====== ANIMAÇÃO ====== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ====== CONTATO ====== */
+    .contato form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background-color: #eef1f4;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: var(--azul-principal);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: var(--azul-secundario);
+    }
+
+    /* ====== RODAPÉ ====== */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: var(--azul-principal);
+      color: white;
+      margin-top: 80px;
+      font-size: 0.95rem;
+    }
+
+    /* ====== RESPONSIVIDADE ====== */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      section { padding: 60px 6%; }
+      nav ul { gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HR CONNECT</h1>
+    <p>Conectando talentos, impulsionando resultados.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section id="sobre" class="fade-in">
+    <h2>Sobre o RH</h2>
+    <p>
+      A <strong>HR CONNECT</strong> é uma empresa especializada em soluções de Recursos Humanos que conectam pessoas e empresas com eficiência, empatia e inovação.  
+      Nosso propósito é impulsionar o sucesso organizacional por meio do desenvolvimento de talentos e da gestão estratégica de pessoas.
+    </p>
+  </section>
+
+  <section id="servicos" class="fade-in">
+    <h2>Nossos Serviços</h2>
+    <p>Conheça as principais áreas em que a HR CONNECT pode transformar sua empresa:</p>
+
+    <div class="servicos">
+      <div class="servico">
+        <h3>Recrutamento e Seleção</h3>
+        <p>Processos estratégicos para atrair e selecionar os profissionais ideais, alinhados à cultura da empresa.</p>
+        <a href="#">Saiba mais</a>
+      </div>
+
+      <div class="servico">
+        <h3>Treinamento e Desenvolvimento</h3>
+        <p>Programas de capacitação personalizados para o aprimoramento técnico e comportamental das equipes.</p>
+        <a href="#">Saiba mais</a>
+      </div>
+
+      <div class="servico">
+        <h3>Gestão de Benefícios</h3>
+        <p>Administração eficiente de benefícios corporativos, garantindo satisfação e equilíbrio para os colaboradores.</p>
+        <a href="#">Saiba mais</a>
+      </div>
+
+      <div class="servico">
+        <h3>Consultoria Organizacional</h3>
+        <p>Diagnósticos, planos de carreira e estruturação de equipes com base em dados e boas práticas de mercado.</p>
+        <a href="#">Saiba mais</a>
+      </div>
+
+      <div class="servico">
+        <h3>Integração de Novos Talentos</h3>
+        <p>Processos de onboarding modernos para promover uma adaptação acolhedora e produtiva desde o primeiro dia.</p>
+        <a href="#">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato fade-in">
+    <h2>Fale Conosco</h2>
+    <p>Entre em contato com a equipe HR CONNECT. Teremos prazer em atendê-lo.</p>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea rows="5" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 HR CONNECT - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    // Animação de fade-in suave ao rolar a página
+    const elementos = document.querySelectorAll('.fade-in');
+    const aparecer = () => {
+      elementos.forEach(el => {
+        const posicao = el.getBoundingClientRect().top;
+        const tela = window.innerHeight - 100;
+        if (posicao < tela) el.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', aparecer);
+    window.addEventListener('load', aparecer);
+  </script>
+
+</body>
+</html>
